@@ -1,0 +1,3 @@
+# Only for the Azure connectivity prototype in this folder
+azure-iot-device
+azure-functions

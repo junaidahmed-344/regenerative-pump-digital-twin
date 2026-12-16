@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Large ANSYS outputs are kept out of the repository (GitHub limit is 100 MB)
+*.twin
+*.fmu
+*.tbrom.mod
+*.wbpj
+*_files/
+*.cas.h5
+*.dat.h5

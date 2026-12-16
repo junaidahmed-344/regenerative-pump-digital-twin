@@ -1,0 +1,4 @@
+dtrg - INFO - Running Export mode in DTRG with arguments:
+
+dtrg - INFO - Namespace(ExportMode='twin', InputComponent='D:\\Twin\\TwinModel_TwinBuilder2.tmpfmu', Key='Other', NumberOfTwinsDeployed=1, makefile='Makefile', output='D:\\Twin\\TwinModel_TwinBuilder2.twin', rebuild=False, sml='Default.sml')
+dtrg - INFO - Export Successful
