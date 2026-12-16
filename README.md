@@ -126,7 +126,7 @@ flow sensor is used for validation.
 └── docs/
     ├── media/      CFD animations (GIF)
     ├── images/     CFD, ROM and probe-point results
-    ├── report/     project poster
+    ├── report/     BE thesis report (PDF) and project poster
     └── project_files.md   what came from Google Drive and what was left out</code></pre>
 
 ## Walkthrough
@@ -179,5 +179,7 @@ resolved in the project (see [rom/README.md](rom/README.md)).
 Muhammad Abdullah Amin Mufti, Muhammad Haseem Khan, **Junaid Ahmed**, Sarim Farqaleet Khan.  
 Supervisor: Brig. Dr. Imran Akhtar, NUST College of Electrical and Mechanical Engineering.
 
-The code is released under the MIT licence. The poster, CAD, figures and animations are the
+The full BE thesis is in [docs/report/Digital_Twin_Final_Thesis_Report.pdf](docs/report/Digital_Twin_Final_Thesis_Report.pdf).
+
+The code is released under the MIT licence. The thesis, poster, CAD, figures and animations are the
 team's work; the thesis states that its intellectual property rests with NUST College of E&ME.
